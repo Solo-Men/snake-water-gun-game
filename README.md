@@ -16,7 +16,7 @@ What I Learned
 
 This was my introduction to writing decision-making logic in Python — comparing user input against a set of rules using conditional statements (if/elif/else) to determine outcomes.
 
-How to Run
+How to Run:
 bash
 python snake_water_gun.py
 
